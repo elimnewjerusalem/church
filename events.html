@@ -1,363 +1,249 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="forest" data-page="events">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  
-  
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Live & Events | ENJC</title>
-  <meta name="description" content="ENJC live streams, recent services, verse reels, and community testimonials.">
-  <link rel="manifest" href="data/manifest.json">
-
-  
-
-<link rel="canonical" href="https://elimnewjerusalem.github.io/church/events.html">
-  <meta property="og:title" content="Events | ENJC — Elim New Jerusalem Church">
-  <meta property="og:description" content="Upcoming events, prayer meetings, and special services at Elim New Jerusalem Church, Chennai.">
-  <meta property="og:url" content="https://elimnewjerusalem.github.io/church/events.html">
-  <meta property="og:type" content="website">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events &amp; Sermons — Elim New Jerusalem Church</title>
+<meta name="description" content="Live services, upcoming gatherings and latest sermons from Elim New Jerusalem Church, Tondiarpet, Chennai.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Noto+Serif+Tamil:wght@400;600;700&display=swap" onload="this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Noto+Serif+Tamil:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700\&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600\&family=Noto+Serif+Tamil:wght@400;600;700\&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home-redesign.css">
+<link rel="stylesheet" href="css/pages-redesign.css">
+<link rel="stylesheet" href="css/events-redesign.css">
 </head>
-<body>
-<a href="#main" class="skip-to-content">Skip to main content</a>
-<header>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <div class="container">
-      <a href="index.html" class="nav-logo" aria-label="ENJC home">
-        <img src="images/logo/logo.png" class="nav-logo__img" alt="ENJC logo" width="36" height="36" onerror="this.style.display='none'">
-        <div>
-          <div class="nav-logo__name">ENJC</div>
-          <div class="nav-logo__sub">Elim New Jerusalem Church · Tondiarpet</div>
-        </div>
-      </a>
-      <ul class="nav-links" id="nav-links" role="list" aria-label="Main navigation">
-        <li><a href="index.html" class="nav-link">Home</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="ministries.html" class="nav-link">Ministries</a></li>
-        <li><a href="events.html" class="nav-link  nav-link--active" aria-current="page">Events</a></li>
-        <li><a href="gallery.html" class="nav-link">Gallery</a></li>        <li><a href="contact.html" class="nav-link">Contact</a></li>
-      </ul>
-      <div class="nav-controls">
-        <a href="contact.html" class="nav-visit-btn">📍 Visit Us</a>
+<body class="hr">
+
+<nav class="nav scrolled" id="siteNav">
+  <div class="wrap">
+    <a href="index.html" class="nav-brand">
+      <img src="images/logo/logo.png" alt="ENJC logo">
+      <div><div class="name">ENJC</div><div class="sub">Elim New Jerusalem Church</div></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="ministries.html">Ministries</a></li>
+      <li><a href="events.html" class="active">Events</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-ghost btn-sm"><i class="ti ti-map-pin"></i>Visit Us</a>
+      <a href="#live" class="btn btn-primary btn-sm"><i class="ti ti-player-play"></i>Watch Live</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <img src="images/gallery/g3.webp" alt="ENJC worship in spirit — white dove">
+  <div class="page-hero-inner">
+    <div class="wrap">
+      <div>
+        <h1>Events &amp; <em>Sermons</em></h1>
+        <p>Join us for powerful times of worship, prayer, teaching and fellowship — live or on demand.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><i class="ti ti-chevron-right"></i><span>Events &amp; Sermons</span></div>
       </div>
-      <button class="nav-hamburger" id="nav-hamburger" onclick="toggleMenu()"
-        aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
-        <span class="nav-hamburger__line"></span>
-        <span class="nav-hamburger__line"></span>
-        <span class="nav-hamburger__line"></span>
-      </button>
-    </div>
-    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-      <a href="index.html" class="mobile-menu__link">Home</a>
-      <a href="about.html" class="mobile-menu__link">About</a>
-      <a href="ministries.html" class="mobile-menu__link">Ministries</a>
-      <a href="events.html" class="mobile-menu__link  is-active" aria-current="page">Events</a>
-      <a href="gallery.html" class="mobile-menu__link">Gallery</a>      <a href="contact.html" class="mobile-menu__link">Contact</a>
-    </div>
-  </nav>
-</header>
-
-<main>
-
-  <!-- Page hero -->
-  <section class="page-hero" aria-labelledby="page-title">
-    <div class="container">
-      <p class="section-tag anim-wipe">Live &amp; Schedule</p>
-      <h1 id="page-title">Live &amp; <em>Events</em></h1>
-      <p>Join us for worship, fellowship, and special gatherings</p>
-    </div>
-  </section>
-
-  <!-- Live Stream — rendered by js/live-stream.js -->
-  <section id="live-stream-section" class="reveal-on-scroll section-sm s-dark" aria-labelledby="live-heading">
-    <div class="container">
-      <p class="section-tag anim-wipe">Live Stream</p>
-      <h2 class="section-heading">Join Us <em>This Week</em></h2>
-      <div class="section-rule" aria-hidden="true"></div>
-      <!--
-        live-stream.js checks the current time against the service schedule.
-        • During service hours  → shows "LIVE NOW" badge + YouTube player
-        • Outside service hours → shows offline card with schedule times
-        To go live: set YOUTUBE_LIVE_IDS.mainChannel in js/live-stream.js
-      -->
-      <div id="live-stream-container"></div>
-    </div>
-  </section>
-
-
-
-  <!-- Recent Live Streams -->
-  <section class="reveal-on-scroll section s-light" aria-labelledby="streams-heading">
-    <div class="container">
-      <p class="section-tag anim-wipe">Watch Again</p>
-      <h2 class="section-heading">📺 Recent Live <em>Streams</em></h2>
-      <div class="section-rule" aria-hidden="true"></div>
-      <p class="section-sub anim-fade-up delay-1">Catch up on our latest worship services and devotionals</p>
-      <!-- Populated by js/events.js from data/events.json → recentStreams[] -->
-      <div class="grid-3" id="recent-streams-grid"></div>
-      <div class="text-center mt-7">
-        <a href="https://www.youtube.com/@ElimNewJerusalemChurchOfficial" target="_blank" rel="noopener" class="btn btn--gold">View All on YouTube</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- Most Watched -->
-  <section class="reveal-on-scroll section s-dark2" aria-labelledby="popular-heading">
-    <div class="container">
-      <p class="section-tag anim-wipe">Popular</p>
-      <h2 class="section-heading">🔥 Most Watched <em>Messages</em></h2>
-      <div class="section-rule" aria-hidden="true"></div>
-      <p class="section-sub anim-fade-up delay-1">Popular sermons and devotionals that touched hearts</p>
-            <!-- Populated by js/events.js from data/events.json → mostWatched[] -->
-      <div class="grid-3" id="most-watched-grid"></div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-
-  <div class="divider"></div>
-
-  <!-- ═══ FEATURED SERVICES — Sunday / Friday / Promise ═══ -->
-  <section class="reveal-on-scroll section s-light2" aria-labelledby="services-heading">
-    <div class="container">
-      <p class="section-tag anim-wipe">Watch & Worship</p>
-      <h2 class="section-heading" id="services-heading">Our <em>Services</em></h2>
-      <div class="section-rule" aria-hidden="true"></div>
-      <div class="services-grid">
-
-        <!-- Sunday -->
-        <div>
-          <div class="svc-row-header">
-            <span class="svc-dot svc-dot--purple"></span>
-            <h3 style="font-size:14px;font-weight:700;color:var(--color-text);letter-spacing:0.06em;text-transform:uppercase;">🙏 Sunday Service</h3>
-          </div>
-          <div id="sunday-section"></div>
-        </div>
-
-        <!-- Friday -->
-        <div>
-          <div class="svc-row-header">
-            <span class="svc-dot svc-dot--green"></span>
-            <h3 style="font-size:14px;font-weight:700;color:var(--color-text);letter-spacing:0.06em;text-transform:uppercase;">✝️ Friday Prayer</h3>
-          </div>
-          <div id="friday-section"></div>
-        </div>
-
-        <!-- Promise -->
-        <div>
-          <div class="svc-row-header">
-            <span class="svc-dot svc-dot--blue"></span>
-            <h3 style="font-size:14px;font-weight:700;color:var(--color-text);letter-spacing:0.06em;text-transform:uppercase;">🎯 Promise Service</h3>
-          </div>
-          <div id="promise-section"></div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- ═══ DELIVERANCE — Latest 3 ═══ -->
-  <section class="reveal-on-scroll section s-dark3" aria-labelledby="deliverance-heading">
-    <div class="container">
-      <p class="section-tag anim-wipe">Deliverance Ministry</p>
-      <h2 class="section-heading" id="deliverance-heading">🔥 Deliverance <em>Services</em></h2>
-      <div class="section-rule" aria-hidden="true"></div>
-      <p class="section-sub" style="margin-bottom:24px;">Latest Deliverance Meeting messages — New Moon Day every month</p>
-      <div id="deliverance-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;"></div>
-      <div style="text-align:center;margin-top:32px;">
-        <a href="https://www.youtube.com/playlist?list=PLcsOT9w6kTBUbVgaE9w9rP6lA_EWwqPTj"
-           target="_blank" rel="noopener" class="btn btn--gold">View Full Playlist</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- ═══ TESTIMONY — Latest 3 ═══ -->
-  <section class="reveal-on-scroll section s-light" aria-labelledby="testimony-heading">
-    <div class="container">
-      <p class="section-tag anim-wipe">Testimonies</p>
-      <h2 class="section-heading" id="testimony-heading">💬 Testimony <em>Services</em></h2>
-      <div class="section-rule" aria-hidden="true"></div>
-      <p class="section-sub" style="margin-bottom:24px;">God's miracles — healing, deliverance, and salvation testimonies</p>
-      <div id="testimony-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;"></div>
-      <div style="text-align:center;margin-top:32px;">
-        <a href="https://www.youtube.com/playlist?list=PLcsOT9w6kTBXwTSQuvtQDI7gq3nZjIbxJ"
-           target="_blank" rel="noopener" class="btn btn--gold">View Full Playlist</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- Verse Reels -->
-  <section class="reveal-on-scroll section s-dark" aria-labelledby="reels-heading">
-    <div class="container">
-      <p class="section-tag anim-wipe">Short Videos</p>
-      <h2 class="section-heading">📖 Verse <em>Reels</em></h2>
-      <div class="section-rule" aria-hidden="true"></div>
-      <p class="section-sub anim-fade-up delay-1">Daily scripture encouragement in short videos</p>
-      <!-- Populated by js/events.js from data/events.json → verseReels[] -->
-      <div class="reels-row" id="verse-reels-row"></div>
-      <div style="text-align:center;margin-top:32px;">
-        <a href="https://www.youtube.com/@ElimNewJerusalemChurchOfficial" target="_blank" rel="noopener" class="btn btn--gold">More Reels on YouTube</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- Community Testimonials -->
-  <section class="reveal-on-scroll section s-light2" aria-labelledby="testimonials-heading">
-    <div class="container">
-      <div style="max-width:800px;margin:0 auto;text-align:center;">
-        <p class="section-tag" style="justify-content:center;">Community</p>
-        <h2 class="section-heading">💬 What People Are <em>Saying</em></h2>
-      <div class="section-rule" aria-hidden="true"></div>
-
-        <!-- Testimonial carousel -->
-        <div id="testimonial-container">
-          <blockquote class="card testimonial" style="background:var(--bg);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:32px;text-align:left;">
-            <p id="testimonial-text" class="testimonial__text" style="font-family:var(--font-heading);font-size:1.05rem;font-style:italic;color:var(--color-text);line-height:1.8;margin-bottom:16px;">
-              &#8220;The Night Prayer meetings have completely transformed my prayer life. I feel God&#39;s presence so powerfully every time I attend.&#8221;
-            </p>
-            
-          </blockquote>
-        </div>
-
-        <nav class="testimonial-nav" style="display:flex;justify-content:center;gap:8px;margin-top:18px;" aria-label="Testimonial navigation">
-          <button onclick="changeTestimonial(-1)" class="testimonial-nav__btn" aria-label="Previous testimonial">&#10094;</button>
-          <button onclick="changeTestimonial(1)"  class="testimonial-nav__btn" aria-label="Next testimonial">&#10095;</button>
-        </nav>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-  <!-- Footer -->
-  
-
-  <!-- WhatsApp Float -->
-  
-
-  <button class="scroll-top-btn" id="scroll-top-btn" onclick="goTop()" aria-label="Back to top">↑</button>
-
-  <!-- JS: loads videos + testimonials from data/events.json — exposes YT_API_KEY globally -->
-  <script src="js/events.js"></script>
-
-  <!-- JS: live detection -->
-  <script src="js/live-stream.js"></script>
-<!-- Styles -->
-<!-- Styles -->
-
-
-  <!-- Scroll Reveal Observer -->
-  <script>
-  (function(){
-    var els = document.querySelectorAll('.reveal-on-scroll');
-    if (!els.length) return;
-    var obs = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){ e.target.classList.add('is-visible'); obs.unobserve(e.target); }
-      });
-    }, {threshold: 0.1, rootMargin: '0px 0px -40px 0px'});
-    els.forEach(function(el){ obs.observe(el); });
-  })();
-  </script>
-
-<!-- WhatsApp Float -->
-
-
-<!-- Scroll to Top -->
-<!-- FAB Cluster: WhatsApp + Prayer Request -->
-<div class="fab-cluster">
-  <a href="contact.html#prayer" class="fab-btn fab-prayer" title="Prayer Request" aria-label="Submit Prayer Request">
-    <i class="ti ti-hand-stop"></i>
-  </a>
-  <a href="https://wa.me/919444345102" class="fab-btn fab-whatsapp" target="_blank" rel="noopener" title="WhatsApp" aria-label="Chat on WhatsApp">
-    <i class="ti ti-brand-whatsapp"></i>
-  </a>
-</div>
-<button  class="scroll-top-btn" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
-  <i class="ti ti-arrow-up"></i>
-</button>
-
-<script>
-(function(){
-  var btn = document.getElementById('scroll-top-btn');
-  if(!btn) return;
-  window.addEventListener('scroll', function(){
-    btn.classList.toggle('is-visible', window.scrollY > 300);
-  }, {passive:true});
-})();
-</script>
-
-<script>window.ENJC_PAGE="events";</script>
-<footer class="footer">
-  <div class="footer-grid">
-    <div>
-      <div class="footer-brand-name">ENJC · Elim New Jerusalem Church</div>
-      <div class="footer-tagline">"Because you are precious in my sight" — Isaiah 43:4</div>
-      <div class="footer-addr">No.110E, Elaya Street<br>Tondiarpet, Chennai – 600 081<br>+91 94443 45102</div>
-      <div class="footer-social">
-        <a href="https://www.youtube.com/@enjcmedia" class="social-icon" target="_blank" rel="noopener" title="YouTube"><i class="ti ti-brand-youtube"></i></a>
-        <a href="https://www.instagram.com/elimnewjerusalemchurch" class="social-icon" target="_blank" rel="noopener" title="Instagram"><i class="ti ti-brand-instagram"></i></a>
-        <a href="https://www.facebook.com/enjcmedia" class="social-icon" target="_blank" rel="noopener" title="Facebook"><i class="ti ti-brand-facebook"></i></a>
-        <a href="https://wa.me/919444345102" class="social-icon" target="_blank" rel="noopener" title="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a>
-      </div>
-    </div>
-    <div>
-      <div class="footer-col-title">Quick Links</div>
-      <div class="footer-links">
-        <a href="index.html">Home</a><a href="about.html">About</a>
-        <a href="ministries.html">Ministries</a><a href="events.html">Events</a>
-        <a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
-      </div>
-    </div>
-    <div>
-      <div class="footer-col-title">Service Times</div>
-      <div class="footer-links">
-        <a href="#">Sunday · 5:30 / 8:30 AM / 12 PM</a>
-        <a href="#">Friday · 11:00 AM – 1:30 PM</a>
-        <a href="#">Tuesday · 11:00 AM – 4:00 PM</a>
-        <a href="#">Night Prayer · 10:30 PM Daily</a>
-        <a href="#">Promise · 1st of every month</a>
+      <div class="page-hero-card">
+        <div class="eyebrow"><i class="ti ti-bell"></i>Never Miss an Update</div>
+        <h4>Subscribe on YouTube</h4>
+        <p>Get notified the moment we go live for worship and prayer.</p>
+        <a href="https://www.youtube.com/@ElimNewJerusalemChurchOfficial?sub_confirmation=1" target="_blank" class="btn btn-gold btn-sm">Subscribe Now<i class="ti ti-arrow-right"></i></a>
       </div>
     </div>
   </div>
-  <div class="footer-bottom">
-    <div>© 2026 Elim New Jerusalem Church, Chennai. All rights reserved.</div>
-    <div>Built with ❤️ for the Kingdom of God</div>
+</header>
+
+<section style="padding:80px 0 0;">
+  <div class="wrap">
+
+    <!-- TABS -->
+    <div class="ev-tabs">
+      <button class="active" data-tab="events"><i class="ti ti-calendar-event"></i>Events</button>
+      <button data-tab="sermons"><i class="ti ti-player-play"></i>Sermons</button>
+    </div>
+
+    <!-- LIVE STREAM — real auto-detect widget (js/live-stream.js), unchanged -->
+    <div class="live-wrap" id="live">
+      <div class="section-head">
+        <div class="eyebrow">Right Now</div>
+        <h2>Watch <em style="color:var(--gold)">Live</em></h2>
+        <p>We auto-detect our live YouTube broadcast during every scheduled service — no need to hunt for the link.</p>
+      </div>
+      <!-- Live Stream — rendered by js/live-stream.js. Set schedule in that file. -->
+      <section id="live-stream-section">
+        <div id="live-stream-container"></div>
+      </section>
+    </div>
+
+    <!-- EVENTS TAB -->
+    <div class="ev-panel active" data-panel="events">
+
+      <div class="section-head reveal" style="margin-bottom:28px;">
+        <div class="eyebrow">Weekly Gatherings</div>
+        <h2>When We <em>Meet</em></h2>
+      </div>
+      <div class="gather-grid">
+        <div class="gather-card reveal"><span class="tag">Every Week</span><i class="ti ti-building-church"></i><h4>Sunday Worship</h4><div class="day">Every Sunday</div><div class="time">5:30 · 8:30 AM · 12:00 PM</div><p>Powerful worship, inspiring messages and fellowship with believers.</p></div>
+        <div class="gather-card reveal"><span class="tag">Every Week</span><i class="ti ti-hand-sign"></i><h4>Tuesday Prayer</h4><div class="day">Every Tuesday</div><div class="time">11:00 AM – 4:00 PM</div><p>Special prayer gathering — come seek God's presence together.</p></div>
+        <div class="gather-card reveal"><span class="tag">Every Week</span><i class="ti ti-flame"></i><h4>Friday Family Blessing Prayer</h4><div class="day">Every Friday</div><div class="time">11:00 AM – 1:00 PM</div><p>Come together in unity and power as we lift our voices in prayer.</p></div>
+        <div class="gather-card reveal"><span class="tag">Every Week</span><i class="ti ti-users"></i><h4>Youth Fellowship</h4><div class="day">Every Saturday</div><div class="time">6:00 – 7:00 PM</div><p>Dynamic gatherings for young people to grow in faith together.</p></div>
+      </div>
+
+      <!-- PROMISE SERVICE + COUNTDOWN -->
+      <div class="promise-feat reveal">
+        <div>
+          <div class="eyebrow">Monthly · Upcoming</div>
+          <h2>Promise Service</h2>
+          <p>A special worship service on the first day of each month to start the month in God's presence.</p>
+          <div class="meta"><span><i class="ti ti-calendar"></i>1st of Every Month</span><span><i class="ti ti-clock"></i>5:30 – 7:30 AM</span><span><i class="ti ti-map-pin"></i>ENJC Church, Tondiarpet</span></div>
+        </div>
+        <div class="countdown" id="countdown">
+          <div><strong id="cd-d">--</strong><span>Days</span></div>
+          <div><strong id="cd-h">--</strong><span>Hours</span></div>
+          <div><strong id="cd-m">--</strong><span>Mins</span></div>
+          <div><strong id="cd-s">--</strong><span>Secs</span></div>
+        </div>
+      </div>
+
+      <!-- DELIVERANCE MEETING -->
+      <div class="gather-grid" style="grid-template-columns:1fr;margin-bottom:64px;">
+        <div class="gather-card reveal" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+          <i class="ti ti-moon" style="margin:0;font-size:32px;"></i>
+          <div style="flex:1;min-width:220px;">
+            <h4 style="margin-bottom:4px;">Deliverance Meeting</h4>
+            <p style="margin:0;">Every New Moon Day, 6:00 PM — prayer, healing &amp; deliverance. All are welcome.</p>
+          </div>
+          <a href="https://maps.google.com/?q=No.10E+Elaya+Street+Tondiarpet+Chennai+600081" target="_blank" class="btn btn-primary btn-sm">Get Directions<i class="ti ti-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERMONS TAB -->
+    <div class="ev-panel" data-panel="sermons">
+
+      <div class="dyn-section reveal">
+        <div class="section-head">
+          <div><div class="eyebrow">Recently Streamed</div><h2>Recent <em>Live Services</em></h2></div>
+          <a href="https://www.youtube.com/@ElimNewJerusalemChurchOfficial" target="_blank">View All on YouTube<i class="ti ti-arrow-right"></i></a>
+        </div>
+        <div class="grid-3" id="recent-streams-grid"></div>
+      </div>
+
+      <div class="dyn-section reveal">
+        <div class="section-head">
+          <div><div class="eyebrow">Most Watched</div><h2>Popular <em>Sermons</em></h2></div>
+        </div>
+        <div class="grid-3" id="most-watched-grid"></div>
+      </div>
+
+      <div class="dyn-section reveal">
+        <div class="section-head">
+          <div><div class="eyebrow">🔥 Deliverance</div><h2>Deliverance <em>Services</em></h2></div>
+          <a href="https://www.youtube.com/playlist?list=PLcsOT9w6kTBUbVgaE9w9rP6lA_EWwqPTj" target="_blank">Full Playlist<i class="ti ti-arrow-right"></i></a>
+        </div>
+        <div class="grid-3" id="deliverance-grid"></div>
+      </div>
+
+      <div class="dyn-section reveal">
+        <div class="section-head">
+          <div><div class="eyebrow">💬 Testimony</div><h2>Testimony <em>Services</em></h2></div>
+          <a href="https://www.youtube.com/playlist?list=PLcsOT9w6kTBXwTSQuvtQDI7gq3nZjIbxJ" target="_blank">Full Playlist<i class="ti ti-arrow-right"></i></a>
+        </div>
+        <div class="grid-3" id="testimony-grid"></div>
+      </div>
+
+      <div class="dyn-section reveal">
+        <div class="section-head">
+          <div><div class="eyebrow">Shorts</div><h2>Verse <em>Reels</em></h2></div>
+          <a href="https://www.youtube.com/@ElimNewJerusalemChurchOfficial" target="_blank">More on YouTube<i class="ti ti-arrow-right"></i></a>
+        </div>
+        <div class="reels-row" id="verse-reels-row"></div>
+      </div>
+
+    </div>
+
+    <!-- TESTIMONIALS ROTATOR -->
+    <div class="testi-rotator reveal">
+      <div class="eyebrow" style="margin-bottom:14px;">Testimonies</div>
+      <p id="testimonial-text">Loading testimonies…</p>
+      <div id="testimonial-author"></div>
+      <div class="testi-nav">
+        <button onclick="window.changeTestimonial(-1)" aria-label="Previous"><i class="ti ti-chevron-left"></i></button>
+        <button onclick="window.changeTestimonial(1)" aria-label="Next"><i class="ti ti-chevron-right"></i></button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div><h3>Stay Updated</h3><p>Subscribe to get the latest updates about our events and sermons.</p></div>
+    <div class="actions"><a href="https://www.youtube.com/@ElimNewJerusalemChurchOfficial?sub_confirmation=1" target="_blank" class="btn btn-gold">Subscribe<i class="ti ti-arrow-right"></i></a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fbrand"><img src="images/logo/logo.png" style="height:34px;width:auto;" alt="ENJC"><span>ENJC</span></div>
+        <p>Elim New Jerusalem Church, Tondiarpet.<br>A place where you can encounter God, experience life, and be part of a family.</p>
+      </div>
+      <div><h5>Quick Links</h5><ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+        <li><a href="ministries.html">Ministries</a></li><li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div><h5>Service Times</h5><ul>
+        <li>Sunday Worship — 8:30 AM–12:00 PM</li><li>Tuesday Prayer — 11:00 AM–4:00 PM</li>
+        <li>Friday Fasting Prayer — 11:00 AM–1:00 PM</li><li>Night Prayer (Daily) — 10:30 PM</li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>No.10E, Elaya Street, Tondiarpet, Chennai – 600 081</li>
+        <li>+91 94443 45102</li><li>enjcofficial@gmail.com</li>
+      </ul></div>
+    </div>
+    <div class="fbottom"><span>© 2026 Elim New Jerusalem Church. All rights reserved.</span><span>Built with ❤ for the Kingdom of God</span></div>
   </div>
 </footer>
 
-<button  class="scroll-top-btn" title="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="ti ti-arrow-up"></i></button>
-<script>
-(function(){var btn=document.getElementById('scroll-top-btn');window.addEventListener('scroll',function(){btn.classList.toggle('is-visible',window.scrollY>400);});})();
-(function(){var btn=document.getElementById('mob-toggle');var links=document.getElementById('nav-links');if(!btn||!links)return;btn.addEventListener('click',function(e){e.stopPropagation();btn.setAttribute('aria-expanded',!links.classList.contains('mob-open')?'true':'false');links.classList.toggle('mob-open');});document.addEventListener('click',function(e){if(!links.contains(e.target)&&!btn.contains(e.target))links.classList.remove('mob-open');});document.addEventListener('keydown',function(e){if(e.key==='Escape')links.classList.remove('mob-open');});})();
-</script>
+<!-- Real dynamic engines — unchanged, keeps live video + auto YouTube data working -->
+<script src="js/events.js"></script>
+<script src="js/live-stream.js"></script>
 
-<nav class="mob-nav" aria-label="Mobile navigation">
-  <div class="mob-nav-inner">
-    <a href="index.html"     class="mob-item"        aria-label="Home">    <i class="ti ti-home"     aria-hidden="true"></i><span>Home</span></a>
-    <a href="events.html"  class="mob-item active" aria-label="Events">  <i class="ti ti-calendar" aria-hidden="true"></i><span>Events</span></a>
-    <a href="gallery.html" class="mob-item"        aria-label="Gallery"> <i class="ti ti-photo"    aria-hidden="true"></i><span>Gallery</span></a>
-    <a href="contact.html" class="mob-item"        aria-label="Visit">   <i class="ti ti-map-pin"  aria-hidden="true"></i><span>Visit</span></a>
-  </div>
-</nav>
-<script src="js/site.js" defer></script>
-<script src="js/design-upgrade.js" defer></script>
-</body></html>
+<script>
+window.addEventListener('scroll',()=>document.getElementById('siteNav').classList.toggle('scrolled',window.scrollY>40),{passive:true});
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// tab toggle
+document.querySelectorAll('.ev-tabs button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.ev-tabs button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const tab=btn.dataset.tab;
+    document.querySelectorAll('.ev-panel').forEach(p=>p.classList.toggle('active', p.dataset.panel===tab));
+  });
+});
+
+// countdown to next Promise Service (1st of month, 5:30 AM)
+function nextPromiseService(){
+  const now=new Date();
+  let t=new Date(now.getFullYear(), now.getMonth(), 1, 5,30,0);
+  if(now>t) t=new Date(now.getFullYear(), now.getMonth()+1, 1, 5,30,0);
+  return t;
+}
+function tickCountdown(){
+  const diff=Math.max(0, nextPromiseService()-new Date());
+  document.getElementById('cd-d').textContent=Math.floor(diff/864e5);
+  document.getElementById('cd-h').textContent=String(Math.floor(diff%864e5/36e5)).padStart(2,'0');
+  document.getElementById('cd-m').textContent=String(Math.floor(diff%36e5/6e4)).padStart(2,'0');
+  document.getElementById('cd-s').textContent=String(Math.floor(diff%6e4/1000)).padStart(2,'0');
+}
+tickCountdown(); setInterval(tickCountdown,1000);
+</script>
+</body>
+</html>
