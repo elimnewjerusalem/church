@@ -3,7 +3,7 @@
 //  Scope: website only (Home, About, Ministries, Events, Gallery, Contact)
 // ═══════════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'enjc-site-v1';
+const CACHE_NAME = 'enjc-site-v2';
 
 // Static shell — cache on install, serve from cache always.
 // Paths are relative to this file's scope (registered at site root).
@@ -18,13 +18,9 @@ const SHELL_ASSETS = [
   '404.html',
   'data/manifest.json',
   'data/events.json',
-  'css/main.css',
-  'css/pages.css',
-  'css/design-system.css',
-  'css/premium-v2.css',
-  'css/mobile-fix.css',
-  'js/site.js',
-  'js/design-upgrade.js',
+  'css/home-redesign.css',
+  'css/pages-redesign.css',
+  'css/events-redesign.css',
   'js/events.js',
   'js/live-stream.js',
   'images/logo/logo.png',

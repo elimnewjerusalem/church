@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Elim New Jerusalem Church — Tondiarpet, Chennai</title>
 <meta name="description" content="Elim New Jerusalem Church, Tondiarpet Chennai. Spirit-filled worship, prayer and deliverance. All welcome in Jesus' name.">
+<link rel="icon" type="image/png" href="images/logo/logo.png">
+<link rel="manifest" href="data/manifest.json">
+<meta name="theme-color" content="#123C2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap">
@@ -275,6 +278,10 @@ function tickCountdown(){
 }
 tickCountdown();
 setInterval(tickCountdown, 1000);
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('js/sw.js').catch(()=>{}));
+}
 </script>
 </body>
 </html>

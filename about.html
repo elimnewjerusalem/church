@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About Us — Elim New Jerusalem Church</title>
 <meta name="description" content="Discover ENJC's story since 1989 — our pastor, mission, vision, and the journey of a Spirit-filled church in Tondiarpet, Chennai.">
+<link rel="icon" type="image/png" href="images/logo/logo.png">
+<link rel="manifest" href="data/manifest.json">
+<meta name="theme-color" content="#123C2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap">
@@ -37,7 +40,7 @@
 
 <!-- PAGE HERO -->
 <header class="page-hero">
-  <img src="images/hero image/h1.jpeg" alt="ENJC worship — God's majesty">
+  <img src="images/hero/h1.jpeg" alt="ENJC worship — God's majesty">
   <div class="page-hero-inner">
     <div class="wrap">
       <div>
@@ -213,6 +216,10 @@
 window.addEventListener('scroll',()=>document.getElementById('siteNav').classList.toggle('scrolled',window.scrollY>40),{passive:true});
 const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('js/sw.js').catch(()=>{}));
+}
 </script>
 </body>
 </html>

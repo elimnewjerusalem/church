@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact Us — Elim New Jerusalem Church</title>
 <meta name="description" content="Contact Elim New Jerusalem Church, Tondiarpet, Chennai — call, WhatsApp, email, or send a prayer request. We'd love to hear from you.">
+<link rel="icon" type="image/png" href="images/logo/logo.png">
+<link rel="manifest" href="data/manifest.json">
+<meta name="theme-color" content="#123C2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap">
@@ -36,7 +39,7 @@
 </nav>
 
 <header class="page-hero">
-  <img src="images/hero image/h2.jpeg" alt="ENJC — Pastor blessing the new year">
+  <img src="images/hero/h2.jpeg" alt="ENJC — Pastor blessing the new year">
   <div class="page-hero-inner">
     <div class="wrap">
       <div>
@@ -182,6 +185,10 @@ document.getElementById('prayerForm').addEventListener('submit',(e)=>{
   const text=`Prayer Request — ENJC%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ARequest: ${encodeURIComponent(message)}`;
   window.open(`https://wa.me/919444345102?text=${text}`,'_blank','noopener');
 });
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('js/sw.js').catch(()=>{}));
+}
 </script>
 </body>
 </html>

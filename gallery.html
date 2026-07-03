@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gallery — Elim New Jerusalem Church</title>
 <meta name="description" content="See what God is doing in and through Elim New Jerusalem Church — worship, prayer, scripture cards and outreach moments.">
+<link rel="icon" type="image/png" href="images/logo/logo.png">
+<link rel="manifest" href="data/manifest.json">
+<meta name="theme-color" content="#123C2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap">
@@ -36,7 +39,7 @@
 </nav>
 
 <header class="page-hero">
-  <img src="images/hero image/h3.jpeg" alt="ENJC gallery — fire and eagle, God's power">
+  <img src="images/hero/h3.jpeg" alt="ENJC gallery — fire and eagle, God's power">
   <div class="page-hero-inner">
     <div class="wrap">
       <div>
@@ -74,6 +77,14 @@
       <div class="g-item" data-cat="scripture"><img src="images/gallery/g4.webp" alt="Promise 2024 scripture card"><div class="cap"><strong>Promise 2024</strong><span>Scripture Card — ENJC</span></div></div>
       <div class="g-item" data-cat="outreach"><img src="images/gallery/g5.webp" alt="Village outreach ministry"><div class="cap"><strong>Village Outreach</strong><span>Taking the Gospel to Chennai — ENJC</span></div></div>
       <div class="g-item" data-cat="scripture"><img src="images/gallery/g7.webp" alt="Scripture card 2026"><div class="cap"><strong>Scripture 2026</strong><span>God's Word — ENJC</span></div></div>
+      <div class="g-item" data-cat="worship"><img src="images/gallery/g11.webp" alt="ENJC worship gathering"><div class="cap"><strong>Worship Gathering</strong><span>ENJC Tondiarpet</span></div></div>
+      <div class="g-item" data-cat="prayer"><img src="images/gallery/g12.webp" alt="ENJC prayer meeting"><div class="cap"><strong>Prayer Meeting</strong><span>ENJC Tondiarpet</span></div></div>
+      <div class="g-item" data-cat="scripture"><img src="images/gallery/g13.webp" alt="ENJC scripture card"><div class="cap"><strong>Scripture Card</strong><span>God's Word — ENJC</span></div></div>
+      <div class="g-item" data-cat="outreach"><img src="images/gallery/g14.webp" alt="ENJC outreach ministry"><div class="cap"><strong>Outreach</strong><span>Serving Chennai — ENJC</span></div></div>
+      <div class="g-item" data-cat="worship"><img src="images/gallery/g15.webp" alt="ENJC worship service"><div class="cap"><strong>Worship Service</strong><span>ENJC Tondiarpet</span></div></div>
+      <div class="g-item" data-cat="prayer"><img src="images/gallery/g16.webp" alt="ENJC prayer gathering"><div class="cap"><strong>Prayer Gathering</strong><span>ENJC Tondiarpet</span></div></div>
+      <div class="g-item" data-cat="scripture"><img src="images/gallery/g17.webp" alt="ENJC scripture card"><div class="cap"><strong>Scripture Card</strong><span>God's Word — ENJC</span></div></div>
+      <div class="g-item" data-cat="outreach"><img src="images/gallery/g18.webp" alt="ENJC outreach"><div class="cap"><strong>Community Outreach</strong><span>ENJC Tondiarpet</span></div></div>
     </div>
   </div>
 </section>
@@ -121,6 +132,10 @@ document.getElementById('galFilters').addEventListener('click',(e)=>{
     item.hidden = !(cat==='all' || item.dataset.cat===cat);
   });
 });
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('js/sw.js').catch(()=>{}));
+}
 </script>
 </body>
 </html>
