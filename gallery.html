@@ -1,396 +1,126 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="forest" data-page="gallery">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gallery | ENJC — Elim New Jerusalem Church, Tondiarpet</title>
-  <link rel="canonical" href="https://elimnewjerusalem.github.io/church/gallery.html">
-  <link rel="icon" type="image/png" href="images/logo/logo.png">
-  <link rel="apple-touch-icon" href="images/logo/logo.png">
-  <link rel="manifest" href="data/manifest.json">
-  <meta name="description" content="Photo gallery of Elim New Jerusalem Church, Tondiarpet, Chennai — worship services, prayer meetings, scripture cards and outreach ministry.">
-  <meta name="keywords" content="ENJC gallery, Elim New Jerusalem Church photos, Tondiarpet church, Chennai church gallery, சபை படங்கள்">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://elimnewjerusalem.github.io/church/gallery.html">
-  <meta property="og:title" content="Gallery | ENJC — Elim New Jerusalem Church">
-  <meta property="og:image" content="https://elimnewjerusalem.github.io/church/images/gallery/g1.webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=DM+Sans:opsz,wght@9..40,400;9..40,600&display=swap" onload="this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=DM+Sans:opsz,wght@9..40,400;9..40,600&display=swap"></noscript>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700\&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600\&family=Noto+Serif+Tamil:wght@400;600;700\&display=swap">
-<link rel="stylesheet" href="css/style.css">
-
-  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Elim New Jerusalem Church</title>
+<meta name="description" content="See what God is doing in and through Elim New Jerusalem Church — worship, prayer, scripture cards and outreach moments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link rel="stylesheet" href="css/home-redesign.css">
+<link rel="stylesheet" href="css/pages-redesign.css">
 </head>
-<body>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <div class="container">
-      <a href="index.html" class="nav-logo" aria-label="ENJC home">
-        <img src="images/logo/logo.png" class="nav-logo__img" alt="ENJC logo" width="36" height="36" onerror="this.style.display='none'">
-        <div>
-          <div class="nav-logo__name">ENJC</div>
-          <div class="nav-logo__sub">Elim New Jerusalem Church · Tondiarpet</div>
-        </div>
-      </a>
-      <ul class="nav-links" id="nav-links" role="list" aria-label="Main navigation">
-        <li><a href="index.html" class="nav-link">Home</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="ministries.html" class="nav-link">Ministries</a></li>
-        <li><a href="events.html" class="nav-link">Events</a></li>
-        <li><a href="gallery.html" class="nav-link nav-link--active" aria-current="page">Gallery</a></li>        <li><a href="contact.html" class="nav-link">Contact</a></li>
-      </ul>
-      <div class="nav-controls">
-        <a href="contact.html" class="nav-visit-btn">📍 Visit Us</a>
-      </div>
-      <button class="nav-hamburger" id="nav-hamburger" onclick="toggleMenu()"
-        aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
-        <span class="nav-hamburger__line"></span>
-        <span class="nav-hamburger__line"></span>
-        <span class="nav-hamburger__line"></span>
-      </button>
+<body class="hr">
+
+<nav class="nav scrolled" id="siteNav">
+  <div class="wrap">
+    <a href="index.html" class="nav-brand">
+      <img src="images/logo/logo.png" alt="ENJC logo">
+      <div><div class="name">ENJC</div><div class="sub">Elim New Jerusalem Church</div></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="ministries.html">Ministries</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-ghost btn-sm"><i class="ti ti-map-pin"></i>Visit Us</a>
+      <a href="events.html" class="btn btn-primary btn-sm"><i class="ti ti-player-play"></i>Watch Live</a>
     </div>
-    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-      <a href="index.html" class="mobile-menu__link">Home</a>
-      <a href="about.html" class="mobile-menu__link">About</a>
-      <a href="ministries.html" class="mobile-menu__link">Ministries</a>
-      <a href="events.html" class="mobile-menu__link">Events</a>
-      <a href="gallery.html" class="mobile-menu__link is-active" aria-current="page">Gallery</a>      <a href="contact.html" class="mobile-menu__link">Contact</a>
-    </div>
-  </nav>
+  </div>
+</nav>
 
-  <main id="main">
-
-    <!-- ── Hero ── -->
-    <section class="gal-hero">
-      <div class="gal-hero-inner">
-        <span class="gal-hero-tag anim-wipe">Our Community</span>
-        <h1>Church <em>Gallery</em></h1>
-        <p>Moments of worship, prayer, fellowship and service captured in Christ.</p>
-        <div class="gal-stats anim-stagger">
-          <div class="gal-stat">
-            <div class="gal-stat-num" id="stat-count">10</div>
-            <div class="gal-stat-lbl">Photos</div>
-          </div>
-          <div class="gal-stat">
-            <div class="gal-stat-num">4</div>
-            <div class="gal-stat-lbl">Categories</div>
-          </div>
-          <div class="gal-stat">
-            <div class="gal-stat-num">2026</div>
-            <div class="gal-stat-lbl">Latest Year</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── Filter Pills ── -->
-    <div class="gal-filter-wrap" role="navigation" aria-label="Gallery categories">
-      <div class="gal-filter-inner" id="filterRow">
-        <button class="gal-pill active"          data-filter="all">All <span class="gal-count">10</span></button>
-        <button class="gal-pill cat-scripture"   data-filter="scripture">Scripture <span class="gal-count">4</span></button>
-        <button class="gal-pill cat-worship"     data-filter="worship">Worship <span class="gal-count">3</span></button>
-        <button class="gal-pill cat-prayer"      data-filter="prayer">Prayer <span class="gal-count">2</span></button>
-        <button class="gal-pill cat-outreach"    data-filter="outreach">Outreach <span class="gal-count">1</span></button>
-      </div>
-    </div>
-
-    <!-- ── Masonry Photo Grid ── -->
-    <section class="gal-masonry-section container" style="padding: 0 0 60px;" aria-label="Church photo gallery">
-      <div class="gal-grid" id="galGrid">
-        <div class="gal-item" data-cat="scripture" tabindex="0" data-src="images/gallery/g1.webp" data-title="Promise 2026" data-sub="Isaiah 43:4 — ENJC Scripture Card">
-          <img src="images/gallery/g1.webp" alt="ENJC Promise 2026 scripture card" loading="eager">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Promise 2026</span></div>
-        </div>
-        <div class="gal-item" data-cat="worship" tabindex="0" data-src="images/gallery/g6.webp" data-title="Lion &amp; Eagle" data-sub="God's Majesty — ENJC Worship">
-          <img src="images/gallery/g6.webp" alt="Lion and eagle — God's majesty" loading="eager">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Lion &amp; Eagle</span></div>
-        </div>
-        <div class="gal-item" data-cat="prayer" tabindex="0" data-src="images/gallery/g8.webp" data-title="Blessed New Year" data-sub="Pas. A. Karthik Daniel — ENJC">
-          <img src="images/gallery/g8.webp" alt="Blessed New Year — Pastor Karthik Daniel" loading="eager">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Blessed New Year</span></div>
-        </div>
-        <div class="gal-item" data-cat="scripture" tabindex="0" data-src="images/gallery/g2.webp" data-title="Promise 2025" data-sub="Isaiah 8:18 — Behold I and My Children">
-          <img src="images/gallery/g2.webp" alt="Promise 2025 scripture card — Isaiah 8:18" loading="lazy">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Promise 2025</span></div>
-        </div>
-        <div class="gal-item" data-cat="worship" tabindex="0" data-src="images/gallery/g9.webp" data-title="Fire &amp; Eagle" data-sub="God's Power — ENJC">
-          <img src="images/gallery/g9.webp" alt="Fire and eagle — God's power" loading="lazy">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Fire &amp; Eagle</span></div>
-        </div>
-        <div class="gal-item" data-cat="prayer" tabindex="0" data-src="images/gallery/g10.webp" data-title="Night Prayer" data-sub="Daily 10:30 PM — ENJC Tondiarpet">
-          <img src="images/gallery/g10.webp" alt="Night prayer — ENJC daily 10:30 PM" loading="lazy">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Night Prayer</span></div>
-        </div>
-        <div class="gal-item" data-cat="worship" tabindex="0" data-src="images/gallery/g3.webp" data-title="White Dove" data-sub="Worship in Spirit and Truth — ENJC">
-          <img src="images/gallery/g3.webp" alt="White dove — worship in spirit" loading="lazy">
-          <div class="gal-item__overlay"><span class="gal-item__caption">White Dove</span></div>
-        </div>
-        <div class="gal-item" data-cat="scripture" tabindex="0" data-src="images/gallery/g4.webp" data-title="Promise 2024" data-sub="Scripture Card — ENJC">
-          <img src="images/gallery/g4.webp" alt="Promise 2024 scripture card" loading="lazy">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Promise 2024</span></div>
-        </div>
-        <div class="gal-item" data-cat="outreach" tabindex="0" data-src="images/gallery/g5.webp" data-title="Village Outreach" data-sub="Taking the Gospel to Chennai — ENJC">
-          <img src="images/gallery/g5.webp" alt="Village outreach ministry — ENJC" loading="lazy">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Village Outreach</span></div>
-        </div>
-        <div class="gal-item" data-cat="scripture" tabindex="0" data-src="images/gallery/g7.webp" data-title="Scripture 2026" data-sub="God's Word — ENJC">
-          <img src="images/gallery/g7.webp" alt="Scripture card 2026 — ENJC" loading="lazy">
-          <div class="gal-item__overlay"><span class="gal-item__caption">Scripture 2026</span></div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ── Lightbox ── -->
-    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
-      <span class="lb-counter" id="lb-counter">1 / 10</span>
-      <button class="lb-close" id="lb-close" aria-label="Close lightbox">
-        <i class="ti ti-x" aria-hidden="true"></i>
-      </button>
-      <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous photo">
-        <i class="ti ti-chevron-left" aria-hidden="true"></i>
-      </button>
-      <div class="lb-inner">
-        <img class="lb-img" id="lb-img" src="" alt="">
-        <div class="lb-info">
-          <div class="lb-title" id="lb-title"></div>
-          <div class="lb-sub" id="lb-sub"></div>
-        </div>
-      </div>
-      <button class="lb-nav lb-next" id="lb-next" aria-label="Next photo">
-        <i class="ti ti-chevron-right" aria-hidden="true"></i>
-      </button>
-      <div class="lb-thumbs" id="lb-thumbs"></div>
-    </div>
-
-    <!-- ── CTA ── -->
-    <section class="gal-cta" aria-label="Join us">
-      <h2>Come <em>Join Us</em></h2>
-      <p>Three Sunday services every week. All are welcome in Jesus' name.</p>
-      <div class="gal-cta-btns">
-        <a href="contact.html" class="btn-gold">
-          <i class="ti ti-map-pin" aria-hidden="true"></i> Visit Us
-        </a>
-        <a href="events.html" class="btn-outline">
-          <i class="ti ti-calendar" aria-hidden="true"></i> Upcoming Events
-        </a>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="footer" role="contentinfo">
-    <div class="footer-grid container">
-      <div class="footer-brand">
-        <div class="footer-brand-name">ENJC · Elim New Jerusalem Church</div>
-        <div class="footer-tagline">"Because you are precious in my sight" — Isaiah 43:4</div>
-        <address class="footer-addr">
-          No.110E, Elaya Street<br>Tondiarpet, Chennai – 600 081<br>
-          <a href="tel:+919444345102">+91 94443 45102</a>
-        </address>
-        <div class="footer-social">
-          <a href="https://www.youtube.com/@enjcmedia" class="social-icon" target="_blank" rel="noopener" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
-          <a href="https://www.instagram.com/elimnewjerusalemchurch" class="social-icon" target="_blank" rel="noopener" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
-          <a href="https://www.facebook.com/enjcmedia" class="social-icon" target="_blank" rel="noopener" aria-label="Facebook"><i class="ti ti-brand-facebook"></i></a>
-          <a href="https://wa.me/919444345102" class="social-icon" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a>
-        </div>
-      </div>
-      <nav aria-label="Quick links">
-        <div class="footer-col-title">Quick Links</div>
-        <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="ministries.html">Ministries</a></li>
-          <li><a href="events.html">Events</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
+<header class="page-hero">
+  <img src="images/gallery/g9.webp" alt="ENJC gallery — fire and eagle, God's power">
+  <div class="page-hero-inner">
+    <div class="wrap">
       <div>
-        <div class="footer-col-title">Service Times</div>
-        <ul class="footer-links">
-          <li>Sunday · 5:30 / 8:30 AM / 12:00 PM</li>
-          <li>Tuesday · 11:00 AM – 4:00 PM</li>
-          <li>Friday · 11:00 AM – 1:30 PM</li>
-          <li>Night Prayer · 10:30 PM Daily</li>
-          <li>Promise · 1st of every month</li>
-        </ul>
+        <h1><em>Gallery</em></h1>
+        <p>See what God is doing in and through Elim New Jerusalem Church.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><i class="ti ti-chevron-right"></i><span>Gallery</span></div>
+      </div>
+      <div class="page-hero-card">
+        <div class="eyebrow"><i class="ti ti-camera"></i>Moments of Faith</div>
+        <h4>Memories for Eternity</h4>
+        <p>Every picture tells the story of God's faithfulness at ENJC.</p>
+        <a href="https://wa.me/919444345102" target="_blank" class="btn btn-gold btn-sm">Share Your Photos<i class="ti ti-upload"></i></a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Elim New Jerusalem Church, Chennai. All rights reserved.</span>
-      <span>Built with ❤️ for the Kingdom of God</span>
+  </div>
+</header>
+
+<section style="padding:80px 0;">
+  <div class="wrap">
+    <div class="gal-filters" id="galFilters">
+      <button class="active" data-cat="all">All Photos</button>
+      <button data-cat="scripture">Scripture</button>
+      <button data-cat="worship">Worship</button>
+      <button data-cat="prayer">Prayer</button>
+      <button data-cat="outreach">Outreach</button>
     </div>
-  </footer>
-
-  <!-- FAB Cluster: WhatsApp + Prayer Request -->
-<div class="fab-cluster">
-  <a href="contact.html#prayer" class="fab-btn fab-prayer" title="Prayer Request" aria-label="Submit Prayer Request">
-    <i class="ti ti-hand-stop"></i>
-  </a>
-  <a href="https://wa.me/919444345102" class="fab-btn fab-whatsapp" target="_blank" rel="noopener" title="WhatsApp" aria-label="Chat on WhatsApp">
-    <i class="ti ti-brand-whatsapp"></i>
-  </a>
-</div>
-  <button id="scroll-top-btn" class="scroll-top" aria-label="Back to top">
-    <i class="ti ti-arrow-up" aria-hidden="true"></i>
-  </button>
-
-  <nav class="mob-nav" aria-label="Mobile navigation">
-    <div class="mob-nav-inner">
-      <a href="index.html"     class="mob-item"        aria-label="Home">    <i class="ti ti-home"     aria-hidden="true"></i><span>Home</span></a>
-      <a href="events.html"  class="mob-item"        aria-label="Events">  <i class="ti ti-calendar" aria-hidden="true"></i><span>Events</span></a>
-      <a href="gallery.html" class="mob-item active" aria-label="Gallery"> <i class="ti ti-photo"    aria-hidden="true"></i><span>Gallery</span></a>
-      <a href="contact.html" class="mob-item"        aria-label="Visit">   <i class="ti ti-map-pin"  aria-hidden="true"></i><span>Visit</span></a>
+    <div class="masonry" id="galGrid">
+      <div class="g-item" data-cat="scripture"><img src="images/gallery/g1.webp" alt="Promise 2026 scripture card"><div class="cap"><strong>Promise 2026</strong><span>Isaiah 43:4 — ENJC Scripture Card</span></div></div>
+      <div class="g-item" data-cat="worship"><img src="images/gallery/g6.webp" alt="Lion and eagle — God's majesty"><div class="cap"><strong>Lion &amp; Eagle</strong><span>God's Majesty — ENJC Worship</span></div></div>
+      <div class="g-item" data-cat="prayer"><img src="images/gallery/g8.webp" alt="Blessed New Year — Pastor Karthik Daniel"><div class="cap"><strong>Blessed New Year</strong><span>Pas. A. Karthik Daniel — ENJC</span></div></div>
+      <div class="g-item" data-cat="scripture"><img src="images/gallery/g2.webp" alt="Promise 2025 scripture card"><div class="cap"><strong>Promise 2025</strong><span>Isaiah 8:18 — Behold I and My Children</span></div></div>
+      <div class="g-item" data-cat="worship"><img src="images/gallery/g9.webp" alt="Fire and eagle — God's power"><div class="cap"><strong>Fire &amp; Eagle</strong><span>God's Power — ENJC</span></div></div>
+      <div class="g-item" data-cat="prayer"><img src="images/gallery/g10.webp" alt="Night prayer — ENJC daily 10:30 PM"><div class="cap"><strong>Night Prayer</strong><span>Daily 10:30 PM — ENJC Tondiarpet</span></div></div>
+      <div class="g-item" data-cat="worship"><img src="images/gallery/g3.webp" alt="White dove — worship in spirit"><div class="cap"><strong>White Dove</strong><span>Worship in Spirit and Truth — ENJC</span></div></div>
+      <div class="g-item" data-cat="scripture"><img src="images/gallery/g4.webp" alt="Promise 2024 scripture card"><div class="cap"><strong>Promise 2024</strong><span>Scripture Card — ENJC</span></div></div>
+      <div class="g-item" data-cat="outreach"><img src="images/gallery/g5.webp" alt="Village outreach ministry"><div class="cap"><strong>Village Outreach</strong><span>Taking the Gospel to Chennai — ENJC</span></div></div>
+      <div class="g-item" data-cat="scripture"><img src="images/gallery/g7.webp" alt="Scripture card 2026"><div class="cap"><strong>Scripture 2026</strong><span>God's Word — ENJC</span></div></div>
     </div>
-  </nav>
+  </div>
+</section>
 
-  <script>
-  (function(){
-    /* ── Theme ── */
-    var t = localStorage.getItem('enjc-theme') || document.documentElement.getAttribute('data-theme') || 'forest';
-    document.documentElement.setAttribute('data-theme', t);
+<section class="cta-band">
+  <div class="wrap">
+    <div><h3>Have Photos to Share?</h3><p>We would love to feature your photos from church events and gatherings.</p></div>
+    <div class="actions"><a href="https://wa.me/919444345102?text=Hi%2C+I%27d+like+to+share+photos+with+ENJC" target="_blank" class="btn btn-gold">Upload Photos<i class="ti ti-upload"></i></a></div>
+  </div>
+</section>
 
-    /* ── Mobile menu ── */
-    var hbtn = document.getElementById('nav-hamburger');
-    var hmenu = document.getElementById('mobile-menu');
-    if(hbtn && hmenu){
-      hbtn.addEventListener('click', function(){
-        var open = hbtn.getAttribute('aria-expanded') === 'true';
-        hbtn.setAttribute('aria-expanded', String(!open));
-        hmenu.setAttribute('aria-hidden', String(open));
-        hbtn.classList.toggle('is-open', !open);
-        hmenu.classList.toggle('is-open', !open);
-      });
-      document.addEventListener('click', function(e){
-        if(!hmenu.contains(e.target) && !hbtn.contains(e.target)){
-          hbtn.setAttribute('aria-expanded','false');
-          hmenu.setAttribute('aria-hidden','true');
-          hbtn.classList.remove('is-open');
-          hmenu.classList.remove('is-open');
-        }
-      });
-    }
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fbrand"><img src="images/logo/logo.png" style="height:34px;width:auto;" alt="ENJC"><span>ENJC</span></div>
+        <p>Elim New Jerusalem Church, Tondiarpet.<br>A place where you can encounter God, experience life, and be part of a family.</p>
+      </div>
+      <div><h5>Quick Links</h5><ul>
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+        <li><a href="ministries.html">Ministries</a></li><li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div><h5>Service Times</h5><ul>
+        <li>Sunday Worship — 8:30 AM–12:00 PM</li><li>Tuesday Prayer — 11:00 AM–4:00 PM</li>
+        <li>Friday Fasting Prayer — 11:00 AM–1:00 PM</li><li>Night Prayer (Daily) — 10:30 PM</li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>No.10E, Elaya Street, Tondiarpet, Chennai – 600 081</li>
+        <li>+91 94443 45102</li><li>enjcofficial@gmail.com</li>
+      </ul></div>
+    </div>
+    <div class="fbottom"><span>© 2026 Elim New Jerusalem Church. All rights reserved.</span><span>Built with ❤ for the Kingdom of God</span></div>
+  </div>
+</footer>
 
-    /* ── Filter ── */
-    var pills = document.querySelectorAll('#filterRow .gal-pill');
-    var gridItems = Array.from(document.querySelectorAll('#galGrid .gal-item'));
-
-    function filterMasonry(cat) {
-      gridItems.forEach(function(item) {
-        if (cat === 'all' || item.dataset.cat === cat) {
-          item.style.display = '';
-          item.style.opacity = '0';
-          item.style.transform = 'translateY(8px)';
-          setTimeout(function() {
-            item.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
-            item.style.opacity = '1';
-            item.style.transform = 'translateY(0)';
-          }, 10);
-        } else {
-          item.style.display = 'none';
-        }
-      });
-    }
-
-    pills.forEach(function(pill){
-      pill.addEventListener('click', function(){
-        pills.forEach(function(p){ p.classList.remove('active'); });
-        pill.classList.add('active');
-        var cat = pill.dataset.filter;
-        var matched = cat === 'all'
-          ? gridItems.length
-          : gridItems.filter(function(item){ return item.dataset.cat === cat; }).length;
-        document.getElementById('stat-count').textContent = matched;
-        filterMasonry(cat);
-      });
-    });
-
-    /* Masonry grid lightbox click */
-    gridItems.forEach(function(item, idx) {
-      item.addEventListener('click', function() {
-        openLb(idx);
-      });
-    });
-
-    /* ══════════════════════════════════════
-       LIGHTBOX
-    ══════════════════════════════════════ */
-    var lb      = document.getElementById('lb');
-    var lbImg   = document.getElementById('lb-img');
-    var lbTitle = document.getElementById('lb-title');
-    var lbSub   = document.getElementById('lb-sub');
-    var lbCnt   = document.getElementById('lb-counter');
-    var lbThumbs= document.getElementById('lb-thumbs');
-    var curIdx  = 0;
-
-    function buildThumbs(){
-      lbThumbs.innerHTML = '';
-      gridItems.forEach(function(item, i){
-        var th = document.createElement('div');
-        th.className = 'lb-thumb' + (i === curIdx ? ' active' : '');
-        th.innerHTML = '<img src="' + item.dataset.src + '" alt="">';
-        th.addEventListener('click', function(){ showSlide(i); });
-        lbThumbs.appendChild(th);
-      });
-    }
-
-    function showSlide(idx){
-      curIdx = idx;
-      var item = gridItems[idx];
-      lbImg.src              = item.dataset.src;
-      lbImg.alt              = item.querySelector('img').alt;
-      lbTitle.textContent    = item.dataset.title || '';
-      lbSub.textContent      = item.dataset.sub   || '';
-      lbCnt.textContent      = (idx+1) + ' / ' + gridItems.length;
-      var ths = lbThumbs.querySelectorAll('.lb-thumb');
-      ths.forEach(function(th,i){ th.classList.toggle('active', i===idx); });
-      if(ths[idx]) ths[idx].scrollIntoView({inline:'center', behavior:'smooth'});
-    }
-
-    function openLb(idx){
-      lb.classList.add('open');
-      document.body.style.overflow = 'hidden';
-      buildThumbs();
-      showSlide(idx);
-      document.getElementById('lb-close').focus();
-    }
-    function closeLb(){
-      lb.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-    function navLb(dir){
-      showSlide((curIdx + dir + gridItems.length) % gridItems.length);
-    }
-
-    document.getElementById('lb-close').addEventListener('click', closeLb);
-    document.getElementById('lb-prev').addEventListener('click',  function(){ navLb(-1); });
-    document.getElementById('lb-next').addEventListener('click',  function(){ navLb(1); });
-    lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
-    document.addEventListener('keydown', function(e){
-      if(!lb.classList.contains('open')) return;
-      if(e.key === 'Escape')     closeLb();
-      if(e.key === 'ArrowLeft')  navLb(-1);
-      if(e.key === 'ArrowRight') navLb(1);
-    });
-
-    /* ── Scroll-top ── */
-    var stBtn = document.getElementById('scroll-top-btn');
-    if(stBtn){
-      window.addEventListener('scroll', function(){ stBtn.classList.toggle('visible', window.scrollY > 400); }, {passive:true});
-      stBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
-    }
-
-    /* ── Boot ── */
-    buildDots();
-    render();
-    startAuto();
-  })();
-  </script>
-  <script src="js/site.js" defer></script>
-  <script src="js/design-upgrade.js" defer></script>
+<script>
+window.addEventListener('scroll',()=>document.getElementById('siteNav').classList.toggle('scrolled',window.scrollY>40),{passive:true});
+document.getElementById('galFilters').addEventListener('click',(e)=>{
+  const btn=e.target.closest('button'); if(!btn) return;
+  document.querySelectorAll('#galFilters button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const cat=btn.dataset.cat;
+  document.querySelectorAll('#galGrid .g-item').forEach(item=>{
+    item.hidden = !(cat==='all' || item.dataset.cat===cat);
+  });
+});
+</script>
 </body>
 </html>
