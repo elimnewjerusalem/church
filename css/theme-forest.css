@@ -269,3 +269,68 @@
    original dark-background design. Every actual usage on this site
    sits on a cream section, so force dark ink here. ── */
 [data-theme="forest"] .heading-light { color: #1c1810 !important; }
+
+/* ================================================================
+   VISIT + STAY CONNECTED — single dark-green block, flows straight
+   into the footer below (no visible seam). Hardcoded colours on
+   purpose, kept self-contained instead of relying on shared vars.
+================================================================ */
+.visit-dark {
+  background: #0c2a1e;
+  padding: 64px 0 56px;
+}
+.visit-dark-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .visit-dark-grid { grid-template-columns: 1fr; gap: 32px; }
+}
+.visit-dark-eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: #c8a45a; margin-bottom: 14px;
+}
+.visit-dark-sub { color: #a8c4b3; font-size: 13px; margin: -8px 0 16px; }
+
+.visit-dark .contact-row { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+.visit-dark .contact-row-icon {
+  width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
+  background: rgba(200,164,90,0.14); display: flex; align-items: center; justify-content: center;
+}
+.visit-dark .contact-row-icon i { color: #c8a45a; font-size: 15px; }
+.visit-dark .contact-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.10em; color: #8fae9c; margin-bottom: 3px; }
+.visit-dark .contact-value { font-size: 13px; color: #e8ede4; line-height: 1.6; }
+
+.visit-dark .map-wrap { border-radius: 16px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.30); aspect-ratio: 4/3; }
+.visit-dark .map-wrap iframe { width: 100%; height: 100%; border: none; display: block; }
+
+.visit-dark-socials { display: flex; gap: 10px; margin-bottom: 20px; }
+.visit-dark-socials a {
+  width: 38px; height: 38px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.10);
+  color: #e8ede4; font-size: 16px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.visit-dark-socials a:hover { background: rgba(200,164,90,0.22); color: #e8c870; }
+
+.visit-dark-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 11px 20px; border-radius: 999px;
+  font-size: 13px; font-weight: 600;
+  background: #c8a45a; color: #14241a;
+  text-decoration: none; margin-top: 4px; margin-right: 8px;
+}
+.visit-dark-btn:hover { background: #e8c870; }
+.visit-dark-btn--outline {
+  background: transparent; color: #e8ede4;
+  border: 1px solid rgba(255,255,255,0.22);
+  margin-top: 10px; display: flex; width: fit-content;
+}
+.visit-dark-btn--outline:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.4); }
+
+/* Footer sits directly under .visit-dark with the same colour and
+   only a faint divider — no background change, no visible seam. */
+.footer { background: #0c2a1e !important; border-top: 1px solid rgba(200,164,90,0.14) !important; padding-top: 40px !important; }
