@@ -23,22 +23,22 @@
       <img src="images/logo/logo.png" alt="ENJC logo">
       <div><div class="name">ENJC</div><div class="sub">Elim New Jerusalem Church</div></div>
     </a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="ministries.html">Ministries</a></li>
       <li><a href="events.html">Events</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="contact.html">Contact</a></li>
+      <li class="nav-cta-mobile nav-cta-outline"><a href="contact.html"><i class="ti ti-map-pin"></i>Visit Us</a></li>
+      <li class="nav-cta-mobile nav-cta-fill"><a href="events.html"><i class="ti ti-player-play"></i>Watch Live</a></li>
     </ul>
     <div class="nav-actions">
       <a href="contact.html" class="btn btn-ghost btn-sm"><i class="ti ti-map-pin"></i>Visit Us</a>
       <a href="events.html" class="btn btn-primary btn-sm"><i class="ti ti-player-play"></i>Watch Live</a>
-    </div>    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><i class="ti ti-menu-2"></i></button>
   </div>
-  <div class="nav-overlay" id="navOverlay"></div>
 </nav>
 
 <section style="min-height:80vh;display:flex;align-items:center;padding:160px 0 100px;">
@@ -85,6 +85,6 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('js/sw.js').catch(()=>{}));
 }
 </script>
-<script src="js/nav.js" defer></script>
+<script src="js/nav-toggle.js"></script>
 </body>
 </html>

@@ -24,22 +24,22 @@
       <img src="images/logo/logo.png" alt="ENJC logo">
       <div><div class="name">ENJC</div><div class="sub">Elim New Jerusalem Church</div></div>
     </a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="ministries.html">Ministries</a></li>
       <li><a href="events.html" class="active">Events</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="contact.html">Contact</a></li>
+      <li class="nav-cta-mobile nav-cta-outline"><a href="contact.html"><i class="ti ti-map-pin"></i>Visit Us</a></li>
+      <li class="nav-cta-mobile nav-cta-fill"><a href="#live"><i class="ti ti-player-play"></i>Watch Live</a></li>
     </ul>
     <div class="nav-actions">
       <a href="contact.html" class="btn btn-ghost btn-sm"><i class="ti ti-map-pin"></i>Visit Us</a>
       <a href="#live" class="btn btn-primary btn-sm"><i class="ti ti-player-play"></i>Watch Live</a>
-    </div>    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><i class="ti ti-menu-2"></i></button>
   </div>
-  <div class="nav-overlay" id="navOverlay"></div>
 </nav>
 
 <header class="page-hero">
@@ -66,8 +66,8 @@
 
     <!-- TABS -->
     <div class="ev-tabs">
-      <button class="active" data-tab="events"><i class="ti ti-calendar-event"></i>Events</button>
-      <button data-tab="sermons"><i class="ti ti-player-play"></i>Sermons</button>
+      <button data-tab="events"><i class="ti ti-calendar-event"></i>Events</button>
+      <button class="active" data-tab="sermons"><i class="ti ti-player-play"></i>Sermons</button>
     </div>
 
     <!-- LIVE STREAM — real auto-detect widget (js/live-stream.js), unchanged -->
@@ -84,7 +84,7 @@
     </div>
 
     <!-- EVENTS TAB -->
-    <div class="ev-panel active" data-panel="events">
+    <div class="ev-panel" data-panel="events">
 
       <div class="section-head reveal" style="margin-bottom:28px;">
         <div class="eyebrow">Weekly Gatherings</div>
@@ -127,7 +127,7 @@
     </div>
 
     <!-- SERMONS TAB -->
-    <div class="ev-panel" data-panel="sermons">
+    <div class="ev-panel active" data-panel="sermons">
 
       <div class="dyn-section reveal">
         <div class="section-head">
@@ -255,6 +255,6 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('js/sw.js').catch(()=>{}));
 }
 </script>
-<script src="js/nav.js" defer></script>
+<script src="js/nav-toggle.js"></script>
 </body>
 </html>

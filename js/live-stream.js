@@ -132,7 +132,7 @@ lsStyles.textContent = `
   .ls-btn-live:hover{background:#cc0000;transform:translateY(-1px)}
 
   /* ── OFFLINE CARD ── */
-  .ls-offline-card{max-width:760px;margin:0 auto;background:var(--color-bg-2);border:1px solid var(--color-gold-border);border-radius:8px;overflow:hidden}
+  .ls-offline-card{max-width:100%;margin:0 auto;background:var(--color-bg-2);border:1px solid var(--color-gold-border);border-radius:8px;overflow:hidden}
   .ls-offline-top{background:var(--color-bg-3);padding:28px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .ls-offline-label{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--color-text-faint);margin-bottom:6px}
   .ls-offline-title{font-family:'Playfair Display',Georgia,serif;color:var(--color-text);font-size:1.25rem;font-weight:700}
