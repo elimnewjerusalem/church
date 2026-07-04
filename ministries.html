@@ -34,8 +34,11 @@
     <div class="nav-actions">
       <a href="contact.html" class="btn btn-ghost btn-sm"><i class="ti ti-map-pin"></i>Visit Us</a>
       <a href="events.html" class="btn btn-primary btn-sm"><i class="ti ti-player-play"></i>Watch Live</a>
-    </div>
+    </div>    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+  <div class="nav-overlay" id="navOverlay"></div>
 </nav>
 
 <header class="page-hero">
@@ -192,5 +195,6 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('js/sw.js').catch(()=>{}));
 }
 </script>
+<script src="js/nav.js" defer></script>
 </body>
 </html>

@@ -249,7 +249,45 @@ body.hr{
 }
 @media (max-width:760px){
   .hr .wrap{padding:0 20px;}
-  .hr .nav-links,.hr .nav-actions .btn-ghost{display:none;}
+  .hr .nav-actions .btn-ghost{display:none;}
+
+  /* Hamburger button */
+  .hr .nav-toggle{
+    display:flex;flex-direction:column;justify-content:center;gap:5px;
+    width:38px;height:38px;background:none;border:none;cursor:pointer;padding:0;
+    margin-left:8px;z-index:201;
+  }
+  .hr .nav-toggle span{
+    display:block;width:100%;height:2px;border-radius:2px;background:#fff;
+    transition:transform .3s var(--ease),opacity .3s var(--ease),background-color .3s var(--ease);
+  }
+  .hr .nav.scrolled .nav-toggle span{background:var(--ink);}
+  .hr .nav.nav-open .nav-toggle span{background:#fff;}
+  .hr .nav.nav-open .nav-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .hr .nav.nav-open .nav-toggle span:nth-child(2){opacity:0;}
+  .hr .nav.nav-open .nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  /* Off-canvas mobile menu */
+  .hr .nav-links{
+    display:flex;flex-direction:column;align-items:flex-start;gap:0;
+    position:fixed;top:0;right:-82%;width:82%;max-width:320px;height:100vh;
+    background:var(--green);padding:100px 32px 40px;
+    transition:right .35s var(--ease);z-index:200;
+    box-shadow:-10px 0 40px rgba(0,0,0,.25);
+  }
+  .hr .nav-links li{width:100%;border-bottom:1px solid rgba(255,255,255,.1);}
+  .hr .nav-links a{display:block;padding:16px 0 !important;font-size:16px;color:#fff !important;}
+  .hr .nav-links a.active::after,.hr .nav-links a:hover::after{background:var(--gold);}
+  .hr .nav.nav-open .nav-links{right:0;}
+
+  /* Backdrop overlay */
+  .hr .nav-overlay{
+    position:fixed;inset:0;background:rgba(9,26,20,.55);
+    opacity:0;pointer-events:none;transition:opacity .3s var(--ease);z-index:199;
+  }
+  .hr .nav.nav-open .nav-overlay{opacity:1;pointer-events:auto;}
+  .hr .nav.nav-open{background:rgba(252,249,243,.98);}
+
   .hr .hero{min-height:100vh;}
   .hr .hero-inner .wrap{flex-direction:column;align-items:flex-start;}
   .hr .hero-card{width:100%;}
