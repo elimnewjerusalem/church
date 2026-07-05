@@ -175,6 +175,9 @@
   .hr .testi-grid{grid-template-columns:1fr;}
   .hr .min-grid-2{grid-template-columns:repeat(2,1fr);}
   .hr .feat-min{grid-template-columns:1fr;}
+  .hr .feat-min .copy{min-width:0;}
+  .hr .feat-min .actions{flex-wrap:wrap;}
+  .hr .feat-min .actions .btn{white-space:normal;}
   .hr .involve-grid{grid-template-columns:repeat(2,1fr);}
   .hr .masonry{columns:2;}
   .hr .contact-cards{grid-template-columns:repeat(2,1fr);}
@@ -194,4 +197,9 @@
   .hr .contact-cards{grid-template-columns:1fr;}
   .hr .form-row{grid-template-columns:1fr;}
   .hr .cta-band .wrap{flex-direction:column;align-items:flex-start;}
+  .hr .cta-band .actions{flex-wrap:wrap;}
+  .hr .cta-band .actions .btn{white-space:normal;}
+  .hr .feat-min .copy{min-width:0;padding:32px 24px;}
+  .hr .feat-min .actions{flex-wrap:wrap;}
+  .hr .feat-min .actions .btn{white-space:normal;}
 }
