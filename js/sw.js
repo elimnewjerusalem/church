@@ -3,7 +3,7 @@
 //  Scope: website only (Home, About, Ministries, Events, Gallery, Contact)
 // ═══════════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'enjc-site-v2';
+const CACHE_NAME = 'enjc-site-v3';
 
 // Static shell — cache on install, serve from cache always.
 // Paths are relative to this file's scope (registered at site root).
